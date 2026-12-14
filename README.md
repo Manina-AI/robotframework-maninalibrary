@@ -100,6 +100,14 @@ Describe what you see instead. Where a locator already works, keep using it: it 
 
 API errors fail with the HTTP status and a plain reason (401 bad key, 402 out of credit, 503 busy; 503 and network errors are retried 3 times).
 
+## Measured on a real phone
+
+Android 6 test phone, uiautomator2 backend, live API, 2026-12-15. Full report with every screenshot: **[docs/test-report.md](https://github.com/Manina-AI/robotframework-maninalibrary/blob/main/docs/test-report.md)**.
+
+- **17 targets: Manina right on 15, wrong on 2.** A selector written from the hierarchy was right on 11, **wrong on 1**, impossible on 4 (1 not judged).
+- Manina helped on a link wrapped inside a sentence, an unlabelled WebView icon and canvas content. On labelled native screens selectors were right on every target and Manina added nothing (it missed one row that was only partly visible). Keep selectors there.
+- The AppiumLibrary backend was not measured on that phone (MIUI blocked installing the Appium server); it is covered by unit and smoke tests.
+
 ## Writing good descriptions
 
 - Name what you see: `blue Continue button`, `Settings gear icon top right`.

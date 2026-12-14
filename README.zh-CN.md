@@ -100,6 +100,14 @@ AppiumLibrary 的定位器（`id=`、`accessibility_id=`、`xpath=`）只能找�
 
 API 出错时会带 HTTP 状态码和原因失败（401 key 无效，402 额度用完，503 繁忙；503 和网络错误会重试 3 次）。
 
+## 真机实测
+
+安卓 6 测试机，uiautomator2 后端，实际调用 API，2026-12-15。完整报告和每张截图：**[docs/test-report.zh-CN.md](https://github.com/Manina-AI/robotframework-maninalibrary/blob/main/docs/test-report.zh-CN.md)**。
+
+- **17 个目标：Manina 对 15 个，错 2 个。** 根据层级写的选择器对 11 个，**错 1 个**，做不到 4 个（1 个未判定）。
+- Manina 在句中折行的链接、无标签的 WebView 图标和 canvas 内容上有帮助。在有标签的原生界面上选择器每个都对，Manina 没有带来好处（还错过一个只露出一部分的行）。那些地方继续用选择器。
+- AppiumLibrary 后端没能在这台手机上实测（MIUI 拦截了 Appium server 的安装），由单元测试和冒烟用例覆盖。
+
 ## 怎么写描述
 
 - 写你看到的：`蓝色的继续按钮`、`右上角的设置齿轮图标`。

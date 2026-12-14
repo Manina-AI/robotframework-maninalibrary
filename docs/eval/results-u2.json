@@ -1,0 +1,257 @@
+{
+ "summary": {
+  "cases": 17,
+  "selector": {
+   "right": 11,
+   "wrong": 1,
+   "impossible": 4,
+   "not judged": 1
+  },
+  "manina": {
+   "right": 15,
+   "wrong": 2,
+   "not found": 0
+  },
+  "calls": 17,
+  "median_ms": 418,
+  "p90_ms": 890,
+  "keyword_median_ms": 2371,
+  "cost_usd": 0.0051
+ },
+ "rows": [
+  {
+   "name": "settings-display-row",
+   "kind": "native, labelled",
+   "description": "Display row in the settings list",
+   "selector": "right",
+   "selector_detail": "title 'Display'",
+   "keyword_ms": 3257,
+   "manina": "right",
+   "manina_detail": "title 'Display'",
+   "calls": [
+    1396
+   ],
+   "present_prob": 1.0
+  },
+  {
+   "name": "settings-sound-row",
+   "kind": "native, labelled",
+   "description": "Sound & vibration row",
+   "selector": "right",
+   "selector_detail": "title 'Sound & vibration'",
+   "keyword_ms": 2425,
+   "manina": "wrong",
+   "manina_detail": "title 'Themes'",
+   "calls": [
+    524
+   ],
+   "present_prob": 0.9997
+  },
+  {
+   "name": "display-back-arrow",
+   "kind": "native icon, labelled",
+   "description": "back arrow at the top left",
+   "selector": "right",
+   "selector_detail": "title 'Settings'",
+   "keyword_ms": 2041,
+   "manina": "right",
+   "manina_detail": "title 'Settings'",
+   "calls": [
+    423
+   ],
+   "present_prob": 0.9987
+  },
+  {
+   "name": "calculator-7",
+   "kind": "native, labelled",
+   "description": "7 key",
+   "selector": "right",
+   "selector_detail": "result '= 7'",
+   "keyword_ms": 2457,
+   "manina": "right",
+   "manina_detail": "result '= 7'",
+   "calls": [
+    376
+   ],
+   "present_prob": 1.0
+  },
+  {
+   "name": "calculator-delete",
+   "kind": "native icon, labelled",
+   "description": "backspace delete key",
+   "selector": "right",
+   "selector_detail": "result '= 7'",
+   "keyword_ms": 2371,
+   "manina": "right",
+   "manina_detail": "result '= 7'",
+   "calls": [
+    372
+   ],
+   "present_prob": 1.0
+  },
+  {
+   "name": "calculator-settings",
+   "kind": "native icon, labelled",
+   "description": "gear icon at the top right",
+   "selector": "right",
+   "selector_detail": "CalSettingsActivity",
+   "keyword_ms": 2337,
+   "manina": "right",
+   "manina_detail": "CalSettingsActivity",
+   "calls": [
+    417
+   ],
+   "present_prob": 0.9892
+  },
+  {
+   "name": "game-menu-icon",
+   "kind": "native icon, labelled",
+   "description": "menu icon at the top left",
+   "selector": "right",
+   "selector_detail": "shows ['Close navigation drawer', 'Settings', 'Statistics']",
+   "keyword_ms": 2037,
+   "manina": "right",
+   "manina_detail": "shows ['Close navigation drawer', 'Settings', 'Statistics']",
+   "calls": [
+    431
+   ],
+   "present_prob": 0.9995
+  },
+  {
+   "name": "game-next-mode-arrow",
+   "kind": "native icon, id only",
+   "description": "right arrow next to the board preview",
+   "selector": "right",
+   "selector_detail": "mode 4x4 -> 5x5",
+   "keyword_ms": 3209,
+   "manina": "right",
+   "manina_detail": "mode 4x4 -> 5x5",
+   "calls": [
+    1553
+   ],
+   "present_prob": 1.0
+  },
+  {
+   "name": "game-start-button",
+   "kind": "native, labelled",
+   "description": "Start New Game button",
+   "selector": "right",
+   "selector_detail": "GameActivity",
+   "keyword_ms": 3256,
+   "manina": "right",
+   "manina_detail": "GameActivity",
+   "calls": [
+    420
+   ],
+   "present_prob": 1.0
+  },
+  {
+   "name": "game-restart-icon",
+   "kind": "native icon, id only",
+   "description": "circular restart arrow next to the score",
+   "selector": "not judged",
+   "selector_detail": "the check matched the button's own id, so it proved nothing; no screenshot was kept",
+   "keyword_ms": 2726,
+   "manina": "right",
+   "manina_detail": "judged from the screenshots: a new board after the tap",
+   "calls": [
+    890
+   ],
+   "present_prob": 0.9998
+  },
+  {
+   "name": "page-user-agreement-link",
+   "kind": "WebView link in a sentence",
+   "description": "User Agreement link",
+   "selector": "wrong",
+   "selector_detail": "0 px of #ff00ff in the status strip",
+   "keyword_ms": 2220,
+   "manina": "right",
+   "manina_detail": "162000 px of #ff00ff in the status strip",
+   "calls": [
+    523
+   ],
+   "present_prob": 1.0
+  },
+  {
+   "name": "page-privacy-policy-link",
+   "kind": "WebView link in a sentence",
+   "description": "Privacy Policy link",
+   "selector": "right",
+   "selector_detail": "160380 px of #0000ff in the status strip",
+   "keyword_ms": 1950,
+   "manina": "right",
+   "manina_detail": "160380 px of #0000ff in the status strip",
+   "calls": [
+    380
+   ],
+   "present_prob": 1.0
+  },
+  {
+   "name": "page-sign-in-button",
+   "kind": "WebView, labelled",
+   "description": "Sign in button",
+   "selector": "right",
+   "selector_detail": "162000 px of #ffff00 in the status strip",
+   "keyword_ms": 2530,
+   "manina": "right",
+   "manina_detail": "162000 px of #ffff00 in the status strip",
+   "calls": [
+    416
+   ],
+   "present_prob": 1.0
+  },
+  {
+   "name": "page-back-icon",
+   "kind": "WebView icon, no label",
+   "description": "back arrow icon at the top left of the page",
+   "selector": "impossible",
+   "keyword_ms": 2542,
+   "manina": "right",
+   "manina_detail": "162000 px of #ff8c00 in the status strip",
+   "calls": [
+    415
+   ],
+   "present_prob": 0.9993
+  },
+  {
+   "name": "page-gear-icon",
+   "kind": "WebView icon, no label",
+   "description": "gear icon at the top right of the page",
+   "selector": "impossible",
+   "keyword_ms": 2363,
+   "manina": "wrong",
+   "manina_detail": "0 px of #00ffff in the status strip",
+   "calls": [
+    401
+   ],
+   "present_prob": 0.971
+  },
+  {
+   "name": "canvas-purple-dot",
+   "kind": "canvas",
+   "description": "the purple circle",
+   "selector": "impossible",
+   "keyword_ms": 2306,
+   "manina": "right",
+   "manina_detail": "162000 px of #800000 in the status strip",
+   "calls": [
+    418
+   ],
+   "present_prob": 1.0
+  },
+  {
+   "name": "canvas-green-dot",
+   "kind": "canvas",
+   "description": "the green circle",
+   "selector": "impossible",
+   "keyword_ms": 2182,
+   "manina": "right",
+   "manina_detail": "163080 px of #00ff00 in the status strip",
+   "calls": [
+    376
+   ],
+   "present_prob": 1.0
+  }
+ ]
+}
