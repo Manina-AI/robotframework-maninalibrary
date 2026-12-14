@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "robotframework-maninalibrary"
+dynamic = ["version"]
+description = "Robot Framework keywords that find, tap and check mobile elements by plain-language description (Manina vision API), on top of AppiumLibrary or uiautomator2."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.8"
+authors = [{ name = "Manina AI" }]
+keywords = ["robotframework", "robot-framework", "appium", "appiumlibrary", "uiautomator2", "android", "ios", "mobile-testing", "test-automation", "ai", "computer-vision", "gui-grounding", "manina"]
+classifiers = [
+    "Framework :: Robot Framework",
+    "Framework :: Robot Framework :: Library",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = ["robotframework>=4.0", "requests", "Pillow"]
+
+[project.optional-dependencies]
+appium = ["robotframework-appiumlibrary"]
+uiautomator2 = ["uiautomator2"]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://manina.ai/llm?ref=pypi-robotframework"
+Keywords = "https://manina-ai.github.io/robotframework-maninalibrary/ManinaLibrary.html"
+"API keys" = "https://manina.ai/account/api-keys"
+"Locate API" = "https://manina.ai/docs/api-locate"
+"Act API" = "https://manina.ai/docs/api-act"
+
+[tool.hatch.version]
+path = "ManinaLibrary/version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ManinaLibrary"]
+
+[tool.hatch.build.targets.sdist]
+include = ["ManinaLibrary", "tests", "README.md", "README.zh-CN.md", "LICENSE"]

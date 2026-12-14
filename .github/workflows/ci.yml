@@ -1,0 +1,25 @@
+name: ci
+
+# Unit tests and the robot smoke suite. The Manina API is mocked: no key, no network calls.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    # 22.04: setup-python still ships Python 3.8 for it
+    runs-on: ubuntu-22.04
+    strategy:
+      matrix:
+        python-version: ['3.8', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e '.[test]'
+      - run: pytest -q
+      - run: robot --outputdir .robot-out tests/robot/smoke.robot
+      - name: Keyword docs build
+        run: python -m robot.libdoc ManinaLibrary /tmp/ManinaLibrary.html
