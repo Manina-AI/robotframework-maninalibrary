@@ -1,0 +1,309 @@
+{
+ "summary": {
+  "cases": 17,
+  "selector": {
+   "right": 6,
+   "wrong": 1,
+   "impossible": 10
+  },
+  "manina": {
+   "right": 16,
+   "wrong": 1,
+   "not found": 0
+  },
+  "calls": 17,
+  "round_trip_ms": {
+   "median": 565,
+   "p90": 1489
+  },
+  "server_ms": {
+   "median": 145,
+   "p90": 148
+  },
+  "keyword_ms": {
+   "median": 5294
+  },
+  "cost_usd": 0.0051
+ },
+ "rows": [
+  {
+   "name": "terms-link",
+   "kind": "web link in text",
+   "description": "Terms of Service link",
+   "locator": "android=new UiSelector().text(\"Terms of Service\")",
+   "selector": "right",
+   "selector_detail": "page saw terms",
+   "keyword_ms": 5731,
+   "manina": "right",
+   "manina_detail": "page saw terms",
+   "calls": [
+    1361
+   ],
+   "server_ms": [
+    148
+   ]
+  },
+  {
+   "name": "privacy-link",
+   "kind": "web link in text",
+   "description": "Privacy Policy link",
+   "locator": "android=new UiSelector().text(\"Privacy Policy\")",
+   "selector": "wrong",
+   "selector_detail": "page saw nothing",
+   "keyword_ms": 5280,
+   "manina": "wrong",
+   "manina_detail": "page saw nothing",
+   "calls": [
+    565
+   ],
+   "server_ms": [
+    151
+   ]
+  },
+  {
+   "name": "continue-button",
+   "kind": "web, labelled",
+   "description": "blue Continue button",
+   "locator": "android=new UiSelector().text(\"Continue\")",
+   "selector": "right",
+   "selector_detail": "page saw continued",
+   "keyword_ms": 4852,
+   "manina": "right",
+   "manina_detail": "page saw continued",
+   "calls": [
+    385
+   ],
+   "server_ms": [
+    144
+   ]
+  },
+  {
+   "name": "icon-heart",
+   "kind": "web icon-only",
+   "description": "heart icon in the top bar",
+   "locator": null,
+   "selector": "impossible",
+   "keyword_ms": 4578,
+   "manina": "right",
+   "manina_detail": "page saw pressed-heart",
+   "calls": [
+    406
+   ],
+   "server_ms": [
+    145
+   ]
+  },
+  {
+   "name": "icon-share",
+   "kind": "web icon-only",
+   "description": "share icon in the top bar",
+   "locator": null,
+   "selector": "impossible",
+   "keyword_ms": 5167,
+   "manina": "right",
+   "manina_detail": "page saw pressed-share",
+   "calls": [
+    385
+   ],
+   "server_ms": [
+    140
+   ]
+  },
+  {
+   "name": "icon-trash",
+   "kind": "web icon-only",
+   "description": "trash can icon in the top bar",
+   "locator": null,
+   "selector": "impossible",
+   "keyword_ms": 4802,
+   "manina": "right",
+   "manina_detail": "page saw pressed-trash",
+   "calls": [
+    387
+   ],
+   "server_ms": [
+    148
+   ]
+  },
+  {
+   "name": "canvas-purple",
+   "kind": "canvas",
+   "description": "purple fruit",
+   "locator": null,
+   "selector": "impossible",
+   "keyword_ms": 5508,
+   "manina": "right",
+   "manina_detail": "page saw fruit-purple",
+   "calls": [
+    415
+   ],
+   "server_ms": [
+    143
+   ]
+  },
+  {
+   "name": "canvas-green",
+   "kind": "canvas",
+   "description": "green fruit",
+   "locator": null,
+   "selector": "impossible",
+   "keyword_ms": 6136,
+   "manina": "right",
+   "manina_detail": "page saw fruit-green",
+   "calls": [
+    1489
+   ],
+   "server_ms": [
+    146
+   ]
+  },
+  {
+   "name": "canvas-bar",
+   "kind": "canvas chart",
+   "description": "the tallest bar in the Visits per day chart",
+   "locator": null,
+   "selector": "impossible",
+   "keyword_ms": 5478,
+   "manina": "right",
+   "manina_detail": "page saw bar-Wed-90",
+   "calls": [
+    757
+   ],
+   "server_ms": [
+    148
+   ]
+  },
+  {
+   "name": "game-pause",
+   "kind": "canvas game icon",
+   "description": "pause button at the top right of the game",
+   "locator": null,
+   "selector": "impossible",
+   "keyword_ms": 5201,
+   "manina": "right",
+   "manina_detail": "page saw game-pause",
+   "calls": [
+    611
+   ],
+   "server_ms": [
+    143
+   ]
+  },
+  {
+   "name": "game-settings",
+   "kind": "canvas game icon",
+   "description": "gear icon at the top right of the game",
+   "locator": null,
+   "selector": "impossible",
+   "keyword_ms": 5191,
+   "manina": "right",
+   "manina_detail": "page saw game-settings",
+   "calls": [
+    448
+   ],
+   "server_ms": [
+    143
+   ]
+  },
+  {
+   "name": "game-coin",
+   "kind": "canvas game",
+   "description": "gold coin",
+   "locator": null,
+   "selector": "impossible",
+   "keyword_ms": 5349,
+   "manina": "right",
+   "manina_detail": "page saw game-coin",
+   "calls": [
+    446
+   ],
+   "server_ms": [
+    141
+   ]
+  },
+  {
+   "name": "game-play",
+   "kind": "canvas game",
+   "description": "PLAY button",
+   "locator": null,
+   "selector": "impossible",
+   "keyword_ms": 5162,
+   "manina": "right",
+   "manina_detail": "page saw game-play",
+   "calls": [
+    436
+   ],
+   "server_ms": [
+    142
+   ]
+  },
+  {
+   "name": "settings-wallpaper",
+   "kind": "native, labelled",
+   "description": "壁纸与个性化",
+   "locator": "android=new UiSelector().text(\"壁纸与个性化\")",
+   "selector": "right",
+   "selector_detail": "opened 壁纸与个性化",
+   "keyword_ms": 6394,
+   "manina": "right",
+   "manina_detail": "opened 壁纸与个性化",
+   "calls": [
+    1557
+   ],
+   "server_ms": [
+    145
+   ]
+  },
+  {
+   "name": "settings-lock-screen",
+   "kind": "native, labelled",
+   "description": "锁屏",
+   "locator": "android=new UiSelector().text(\"锁屏\")",
+   "selector": "right",
+   "selector_detail": "opened 锁屏",
+   "keyword_ms": 5431,
+   "manina": "right",
+   "manina_detail": "opened 锁屏",
+   "calls": [
+    851
+   ],
+   "server_ms": [
+    145
+   ]
+  },
+  {
+   "name": "settings-notifications",
+   "kind": "native, labelled",
+   "description": "通知与状态栏",
+   "locator": "android=new UiSelector().text(\"通知与状态栏\")",
+   "selector": "right",
+   "selector_detail": "opened 通知与状态栏",
+   "keyword_ms": 5294,
+   "manina": "right",
+   "manina_detail": "opened 通知与状态栏",
+   "calls": [
+    723
+   ],
+   "server_ms": [
+    145
+   ]
+  },
+  {
+   "name": "settings-home-screen",
+   "kind": "native, labelled",
+   "description": "桌面",
+   "locator": "android=new UiSelector().text(\"桌面\")",
+   "selector": "right",
+   "selector_detail": "opened 桌面",
+   "keyword_ms": 5609,
+   "manina": "right",
+   "manina_detail": "opened 桌面",
+   "calls": [
+    681
+   ],
+   "server_ms": [
+    142
+   ]
+  }
+ ]
+}

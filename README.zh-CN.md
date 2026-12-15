@@ -102,11 +102,16 @@ API 出错时会带 HTTP 状态码和原因失败（401 key 无效，402 额度�
 
 ## 真机实测
 
-安卓 6 测试机，uiautomator2 后端，实际调用 API，2026-12-15。完整报告和每张截图：**[docs/test-report.zh-CN.md](https://github.com/Manina-AI/robotframework-maninalibrary/blob/main/docs/test-report.zh-CN.md)**。
+**AppiumLibrary 后端**，安卓 13 测试机，实际调用 API，2026-12-15（[报告](https://github.com/Manina-AI/robotframework-maninalibrary/blob/main/docs/test-report.zh-CN.md#appiumlibrary-后端真机安卓-13)）：
+
+- **17 个目标：Manina 对 16 个，错 1 个。** AppiumLibrary 定位器对 6 个，错 1 个，做不到 10 个（3 个无标签网页图标、7 个 canvas 目标）。
+- 两边错的是同一个折成两行的链接。有标签的设置行定位器每次都对：那里继续用定位器。
+- 每次定位模型用时中位数 145 ms；从我们亚洲的电脑往返中位数 565 ms；17 次调用共 $0.0051。
+
+**uiautomator2 后端**，安卓 6 测试机，实际调用 API，2026-12-15。完整报告和每张截图：**[docs/test-report.zh-CN.md](https://github.com/Manina-AI/robotframework-maninalibrary/blob/main/docs/test-report.zh-CN.md)**。
 
 - **17 个目标：Manina 对 15 个，错 2 个。** 根据层级写的选择器对 11 个，**错 1 个**，做不到 4 个（1 个未判定）。
 - Manina 在句中折行的链接、无标签的 WebView 图标和 canvas 内容上有帮助。在有标签的原生界面上选择器每个都对，Manina 没有带来好处（还错过一个只露出一部分的行）。那些地方继续用选择器。
-- AppiumLibrary 后端没能在这台手机上实测（MIUI 拦截了 Appium server 的安装），由单元测试和冒烟用例覆盖。
 
 ## 怎么写描述
 

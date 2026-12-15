@@ -102,11 +102,16 @@ API errors fail with the HTTP status and a plain reason (401 bad key, 402 out of
 
 ## Measured on a real phone
 
-Android 6 test phone, uiautomator2 backend, live API, 2026-12-15. Full report with every screenshot: **[docs/test-report.md](https://github.com/Manina-AI/robotframework-maninalibrary/blob/main/docs/test-report.md)**.
+**AppiumLibrary backend**, Android 13 test phone, live API, 2026-12-15 ([report](https://github.com/Manina-AI/robotframework-maninalibrary/blob/main/docs/test-report.md#appiumlibrary-backend-real-phone-android-13)):
+
+- **17 targets: Manina right on 16, wrong on 1.** An AppiumLibrary locator was right on 6, wrong on 1, impossible on 10 (3 unlabelled web icons, 7 canvas targets).
+- The miss on both sides was the same link wrapped across two lines. On the labelled Settings rows locators were right every time: keep them there.
+- Model time median 145 ms per locate; the round trip from our machine in Asia had a median of 565 ms; 17 calls cost $0.0051.
+
+**uiautomator2 backend**, Android 6 test phone, live API, 2026-12-15. Full report with every screenshot: **[docs/test-report.md](https://github.com/Manina-AI/robotframework-maninalibrary/blob/main/docs/test-report.md)**.
 
 - **17 targets: Manina right on 15, wrong on 2.** A selector written from the hierarchy was right on 11, **wrong on 1**, impossible on 4 (1 not judged).
 - Manina helped on a link wrapped inside a sentence, an unlabelled WebView icon and canvas content. On labelled native screens selectors were right on every target and Manina added nothing (it missed one row that was only partly visible). Keep selectors there.
-- The AppiumLibrary backend was not measured on that phone (MIUI blocked installing the Appium server); it is covered by unit and smoke tests.
 
 ## Writing good descriptions
 
